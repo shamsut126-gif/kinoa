@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/font.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/movie.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="shortcut icon" href="icons/video.png" type="image/x-icon">
+</head>
+<body>
+     <header class="header ">
+        <div class="container">
+            <div class="header__wrapper">
+
+                <div class="header__logo">
+                    <img src="icons/clapperboard (1).png" alt="header-logo" class="logo" width="60">
+                    <h1>КиноМир</h1>
+                </div>
+                
+                <nav class="header__menu">
+                    <img src="icons/burger.png" alt="" class="header__menu-burger">
+                    <ul class="header__menu-list">
+
+                        <li class="header__menu-item">
+                            <a href="index.html" class="header__menu-link">Главная страница</a>
+                        </li>
+                        
+                        <li class="header__menu-item">
+                            <a href="top250.html" class="header__menu-link">Лучшие фильмы</a>
+                        </li>
+
+                        <li class="header__menu-item">
+                            <a href="info.html" class="header__menu-link">Информация о нас</a>
+                        </li>
+
+                    </ul>
+                    
+                </nav>
+        <button class="theme-toggle">Светлая тема</button>
+        <button class="header__button">Регистрация/вход</button>
+
+            <div class="modal">
+                <div class="modal-box">
+                    <input type="text" placeholder="Email">
+                    <input type="text" placeholder="Пароль">
+                    <button class="modal__btn">Войти</button>
+                </div>
+            </div>
+
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="movie_detail">
+
+            <div class="container">
+
+                <h1 class="movie__detail-title title"></h1>
+
+                <div class="movie__detail-content">
+
+                    <img src="" alt="" class="movie__detail-poster">
+                    <div class="movie__detail-info">
+                        <p class="movie__detail-desc"></p>
+                        <p class="movie__detail-genres"></p>
+
+                        <div class="movie__detail-facts">
+
+                            <div class="movie__detail-facts-item">
+                                <h3 class="movie__detail-facts-title">Год выпуска</h3>
+                                <p class="movie__detail-facts-text year"></p>
+                            </div>
+
+                            <div class="movie__detail-facts-item">
+                                <h3 class="movie__detail-facts-title">Возраст</h3>
+                                <p class="movie__detail-facts-text age"></p>
+                            </div>
+
+                            <div class="movie__detail-facts-item">
+                                <h3 class="movie__detail-facts-title">Длительность</h3>
+                                <p class="movie__detail-facts-text timing"></p>
+                            </div>
+
+                            <div class="movie__detail-facts-item">
+                                <h3 class="movie__detail-facts-title">Оценка</h3>
+                                <p class="movie__detail-facts-text rating"></p>
+                            </div>
+                        </div>
+
+                        <div class="movie__detail-stars"></div>
+                        <div class="movie__detail actors">
+                            <h3 class="movie__detail-actors-title">Актеры</h3>
+                            <ul class="movie__detail-actors-list"></ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrapper-top">
+
+                
+                <div class="footer__contacts"> 
+                    <a href="#" class="footer__menu-biglink">Тех. Поддержка:</a>
+                    <a href="#" class="footer__contacts-item">Мы с радостью ответим</a>
+                    <a href="#" class="footer__contacts-item">на ваши вопросы</a>
+                    <a href="#" class="footer__contacts-item">Amir11sh@gmail.com</a>
+                    <a href="#" class="footer__contacts-item">Политика конфеденциальности</a>
+                </div>
+
+                <div class="footer__contacts"> 
+                    <a href="#" class="footer__menu-biglink">Помощь:</a>
+                    <a href="#" class="footer__contacts-item">Информация</a>
+                    <a href="#" class="footer__contacts-item">Вопросы</a>
+                    <a href="#" class="footer__contacts-item">Установка приложения</a>
+                    <a href="#" class="footer__contacts-item">Все вопросы</a>
+                    
+                </div>
+
+                <div class="footer__contacts"> 
+                    <a href="#" class="footer__menu-biglink">КиноМир:</a>
+                    <a href="#" class="footer__contacts-item">Контакты</a>
+                    <a href="#" class="footer__contacts-item">Документы</a>
+                    <a href="#" class="footer__contacts-item">Пользовательское соглашение</a>
+                    <a href="#" class="footer__contacts-item">Приавила применения</a>
+                </div>
+
+                <div class="footer__icons"> 
+                    <img class="footer__contacts-im" src="icons/tg.png">
+                    <img class="footer__contacts-img" src="icons/VK.png">
+                    <img class="footer__contacts-img" src="icons/image.png">
+                    
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/burger.js"></script>
+    <script src="js/script.js"></script> 
+    <script src="js/movie.js"></script> 
+</body>
+</html>

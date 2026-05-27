@@ -1,0 +1,135 @@
+:root  {
+     --main-color: #000000 ;
+    --secondar-color: rgb(255, 255, 255);
+    --accent-color: rgb(255, 255, 255) ;
+    --accent-color-hover: rgb(255, 255, 255);
+    --transition: 0.3s;
+}
+.movie__detail {
+    padding: 40px 0;
+}
+.movie__detail-title {
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+.movie__detail-content {
+    display: flex;
+    align-items: start;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.movie__detail-poster {
+    width: 350px;
+    border-radius: 18px;
+}
+.movie__detail-info {
+    flex: 1;
+    min-width: 280px;
+}
+.movie__detail-desc {
+    font-size: 18px;
+    color: white;
+    margin-bottom: 30px;
+}
+.movie__detail-genres {
+    font-size: 18px;
+    color: white;
+    margin-bottom: 30px;
+}
+.movie__detail-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+.movie__detail-facts-item {
+    text-align: center;
+    min-width: 80px;
+}
+.movie__detail-facts-title {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+.movie__detail-facts-text {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Звезды*/
+
+.movie__detail-stars {
+    display: flex;
+    gap: 10px;
+    
+}
+.movie__detail-stars img {
+    width: 45px;
+    height: 45px;
+}
+
+/* Актеры*/
+
+.movie__detail-actors-title {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.movie__detail-actors-list {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.movie__detail-actors-list li {
+    font-size: 16px;
+}
+.movie__detail-actors-list a {
+    color: rgba(223, 209, 209, 0.925);
+}
+
+/* Темная*/
+.theme-toggle {
+    background: none;
+    border: none;
+    color: white; 
+    font-size: 16px;
+    cursor: pointer;
+    padding: 10px;
+    font-family: inherit; 
+}
+
+/* Cветлая */
+body.light-theme {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+body.light-theme header {
+    background-color: #ffffff;
+}
+
+body.light-theme .theme-toggle,
+body.light-theme .header__logo,
+body.light-theme .header__menu-link,
+body.light-theme .footer__menu-biglink,
+body.light-theme .films__card-title,
+body.light-theme .hero__contacts,
+body.light-theme .header__button,
+body.light-theme .films__title,
+body.light-theme .movie__detail-facts-title,
+body.light-theme .movie__detail-actors-title,
+body.light-theme .movie__detail-facts-text.year,
+body.light-theme .movie__detail-facts-text.age,
+body.light-theme .movie__detail-facts-text.timing,
+body.light-theme .movie__detail-facts-text.rating
+body.light-theme .movie__detail-desc,
+body.light-theme .movie__detail-genres,
+body.light-theme .movie__detail-title
+{
+    color: #000000;
+}
+body.light-theme .footer__contacts-item,
+body.light-theme .movie__detail-actors-list a{
+    color: rgba(99, 89, 89, 0.877);
+}
